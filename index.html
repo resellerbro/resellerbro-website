@@ -206,6 +206,37 @@
 				#container16 #form02 .actions button { font-size: 1.55rem !important; }
 			}
 
+			/* Match the free-scans CTA dimensions and typography to the primary join button. */
+			#container16 .rb-founding-free-scans {
+				display: flex !important;
+				box-sizing: border-box !important;
+				align-items: center !important;
+				justify-content: center !important;
+				width: 100% !important;
+				min-height: 78px !important;
+				padding: 1.15rem 1.5rem !important;
+				margin: 1.6rem auto !important;
+				border: 2px solid #ff9900 !important;
+				border-radius: 9px !important;
+				background: #141414 !important;
+				color: #ff9900 !important;
+				font-family: 'Bebas Neue', sans-serif !important;
+				font-size: clamp(1.55rem, 2.3vw, 1.75rem) !important;
+				font-weight: 400 !important;
+				line-height: 1.15 !important;
+				text-align: center !important;
+				letter-spacing: .015em !important;
+				transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+			}
+			#container16 .rb-founding-free-scans:hover {
+				transform: translateY(-2px);
+				background: #242424 !important;
+				box-shadow: 0 10px 28px rgba(255,153,0,.18);
+			}
+			@media (max-width: 600px) {
+				#container16 .rb-founding-free-scans { min-height: 72px !important; padding: 1rem .8rem !important; font-size: 1.55rem !important; }
+			}
+
 		</style>
 		<noscript><link rel="stylesheet" href="assets/noscript.css" /></noscript>
 	</head>
@@ -1570,7 +1601,7 @@
 										<p class="rb-founding-single-title">JOIN THE FOUNDING 500</p>
 										<p><strong>Start your membership in the Reseller Bro app.</strong> Create your account or log in, then complete secure Stripe checkout for $7.99/month. Your paid membership includes <strong>60 scans every billing month</strong>.</p>
 										<a href="https://resellerbro.onrender.com/?join=founding" class="rb-founding-pay-disabled" style="text-decoration:none;cursor:pointer">[ CREATE ACCOUNT / LOG IN &amp; JOIN ]</a>
-										<a href="https://resellerbro.onrender.com/?join=founding" class="rb-founding-free-scans" style="display:block;box-sizing:border-box;width:100%;margin:0 auto 1.1rem;padding:.85rem .65rem;border:2px solid #ff9900;border-radius:6px;background:#141414;color:#ff9900;font-weight:700;text-align:center;text-decoration:none;cursor:pointer">[ GET 10 FREE SCANS ]</a>
+										<a href="https://resellerbro.onrender.com/?join=founding" class="rb-founding-free-scans" style="text-decoration:none;cursor:pointer">[ CREATE AN ACCOUNT &amp; GET 10 FREE SCANS ]</a>
 										<p class="rb-founding-single-note">Your membership and recurring payment are handled securely inside the Reseller Bro app. No separate website reservation payment is required.</p>
 										<div class="rb-founding-divider"><span>NOT READY TO JOIN?</span></div>
 										<p><strong>Join the free email list.</strong> No payment or reservation required. Get Reseller Bro updates and membership announcements.</p>
